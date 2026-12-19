@@ -32,7 +32,7 @@
     };
   };
 
-  documentation.man.generateCaches = true;
+  documentation.man.cache.enable = true;
 
   # Default handlers for PDFs and the image and video formats used by Yazi.
   xdg.mime.defaultApplications = {
