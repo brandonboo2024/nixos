@@ -7,5 +7,14 @@
   imports = [
     ./base.nix
     ./profiles/river.nix
+    ./modules/cursor.nix
   ];
+
+  # Keep in step with CURSOR_SIZE in config/river/environment.
+  home.pointerCursor.size = 36;
+
+  gtk.font = {
+    name = "Noto Sans";
+    size = 10;
+  };
 }

@@ -217,11 +217,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794818119,
-        "narHash": "sha256-tszHPf55VuaEOsWcPix01t5jNzw/zA3yiNrsOM+9xDg=",
+        "lastModified": 1797663221,
+        "narHash": "sha256-oZ3ykXTCn82cwEx2uH+L4ZA3Eax/YliJhakZXQ7mGNg=",
         "owner": "brandonboo2024",
         "repo": "pi_flake",
-        "rev": "8f773134be07eae9ce45c5dac83d9a13b3453089",
+        "rev": "a315b41cd5e3286922978fbcc9616659c5c51d35",
         "type": "github"
       },
       "original": {
