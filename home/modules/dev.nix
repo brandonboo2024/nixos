@@ -35,7 +35,7 @@ let
     ]))
     # mysql
     # mycli
-    stdman  # c++ ref
+    stdman # c++ ref
     man-pages # syscalls
     glibcInfo
   ];
